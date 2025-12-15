@@ -30,7 +30,7 @@
     "**/*.mts",
     "**/*.ts",
     "**/*.tsx"
-  ],
+, "app/about/Layout/page.js"  ],
   "exclude": [
     "node_modules"
   ]
